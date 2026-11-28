@@ -206,3 +206,9 @@ footer .socialmedia {
     top: 50%;
     transform: translateY(-50%);
 }
+
+.hero article h2 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
