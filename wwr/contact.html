@@ -24,7 +24,8 @@
     </header>
     <main>
         <section class="company-info">
-            <h2>RiverRush Rafting Company</h2>
+            <h1>RiverRush Rafting Company</h1>
+            <h2>RiverRush Rafting</h2>
 
             <div class="contact-details">
                 <p><strong>Address:</strong> Port Harcourt, Rivers State, Nigeria</p>
@@ -54,17 +55,17 @@
                         <legend>What is your message about?</legend>
 
                         <label>
-                            <input type="radio" name="purpose" value="general" required>
+                            <input type="radio" id="general" name="purpose" value="general" required>
                             General Inquiry
                         </label>
 
                         <label>
-                            <input type="radio" name="purpose" value="reservation">
+                            <input type="radio" id="reservation" name="purpose" value="reservation">
                             Reservation Question
                         </label>
 
                         <label>
-                            <input type="radio" name="purpose" value="website">
+                            <input type="radio" id="website" name="purpose" value="website">
                             Website Suggestion
                         </label>
                     </fieldset>
@@ -72,8 +73,8 @@
                     <label for="message">Your Message:</label>
                     <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
 
-                    <label>
-                        <input type="checkbox" name="subscribe">
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
                         Please subscribe me to the monthly newsletter
                     </label>
 

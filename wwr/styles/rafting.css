@@ -238,11 +238,13 @@ footer .socialmedia {
 }
 
 .contact-form {
+    width: 90%;
     max-width: 600px;
     margin: 30px auto;
     padding: 20px;
     background-color: var(--secondary-color);
     border-radius: 8px;
+    box-sizing: border-box;
 }
 
 .contact-form h2 {
@@ -254,17 +256,23 @@ footer .socialmedia {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    width: 100%;
 }
 
 .contact-form input[type="text"],
 .contact-form input[type="email"],
 .contact-form textarea {
     width: 100%;
-    padding: 10px;
+    padding: 12px;
     border: 1px solid #777;
     border-radius: 4px;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
 }
 
 .contact-form fieldset {
@@ -289,34 +297,6 @@ footer .socialmedia {
 
 .contact-form button:hover {
     background-color: var(--accent1-color);
-}
-
-.contact-form {
-    width: 90%;
-    max-width: 600px;
-    margin: 30px auto;
-    padding: 20px;
-    box-sizing: border-box;
-}
-
-.contact-form form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    width: 100%;
-}
-
-.contact-form input[type="text"],
-.contact-form input[type="email"],
-.contact-form textarea {
-    width: 100%;
-    padding: 12px;
-    box-sizing: border-box;
-}
-
-.contact-form textarea {
-    resize: vertical;
-    min-height: 120px;
 }
 
 .company-info {
