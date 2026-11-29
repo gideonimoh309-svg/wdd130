@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact us | Rafting Company</title>
+    <meta name="description" content="contact RiverRush Rafting for adventure information, reservations, and question.">
+    <meta name="author" content="Gideon Imoh Edem">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+
+        <img src="images/riverrush-logo.webp" alt="Rafting Company Logo">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <section class="company-info">
+            <h2>RiverRush Rafting Company</h2>
+
+            <div class="contact-details">
+                <p><strong>Address:</strong> Port Harcourt, Rivers State, Nigeria</p>
+                <p><strong>Phone:</strong> +234 800 000 0000</p>
+                <p><strong>Email:</strong> info@riverrushrafting.com</p>
+            </div>
+        </section>
+
+        <div class="contact-layout">
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps?q=Port+Harcourt,+Rivers+State,+Nigeria&output=embed" title="Map of Port Harcourt" loading="lazy">
+                </iframe>
+            </div>
+
+            <section class="contact-form">
+                <h2>Send Us a Message</h2>
+
+                <form>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                    <fieldset>
+                        <legend>What is your message about?</legend>
+
+                        <label>
+                            <input type="radio" name="purpose" value="general" required>
+                            General Inquiry
+                        </label>
+
+                        <label>
+                            <input type="radio" name="purpose" value="reservation">
+                            Reservation Question
+                        </label>
+
+                        <label>
+                            <input type="radio" name="purpose" value="website">
+                            Website Suggestion
+                        </label>
+                    </fieldset>
+
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+                    <label>
+                        <input type="checkbox" name="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+
+                    <button type="submit">Get in Touch</button>
+                </form>
+            </section>
+
+        </div>
+        <section class="employees">
+            <h2>Meet Our Team</h2>
+
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/employee1.jpg" alt="RiverRush rafting guide">
+                    <figcaption>John Smith – Head Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee2.jpg" alt="RiverRush safety instructor">
+                    <figcaption>Mary Johnson – Safety Instructor</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee3.jpg" alt="RiverRush customer service employee">
+                    <figcaption>David Brown – Customer Service Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 | RiverRush Rafting | Gideon Imoh Edem</p>
+
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram.svg" alt="instagram"></a>
+            <a href="https://www.x.com/">
+                <img src="images/x-social-media-icon.svg" alt="X social media"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>
