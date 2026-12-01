@@ -339,3 +339,187 @@ footer .socialmedia {
         grid-template-columns: 1fr;
     }
 }
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    padding: 8px;
+    text-align: center;
+    opacity: 0.8;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.offering-card {
+    min-width: 0;
+}
+
+.offering-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.newsletter {
+    text-align: center;
+    padding: 20px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.newsletter input {
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--accent1-color);
+}
+
+.trips-cta {
+    text-align: center;
+    padding: 25px;
+    margin: 20px;
+    background-color: var(--accent1-color);
+    color: white;
+}
+
+.trips-cta h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.trips-cta a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.trips-cta a:hover {
+    background-color: white;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 16px;
+}
+
+.trip-card {
+    min-width: 0;
+    border: 1px solid #ccc;
+    padding: 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-card h2 {
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.trip-card p {
+    margin: 8px 0;
+    padding: 0;
+}
+
+.trip-table-section {
+    margin: 25px 16px;
+}
+
+.trip-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.trip-table th,
+.trip-table td {
+    border: 1px solid #777;
+    padding: 12px;
+    text-align: left;
+}
+
+.trip-table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.trip-contact {
+    text-align: center;
+    padding: 20px;
+}
+
+.trip-contact a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.trip-contact a:hover {
+    background-color: var(--accent1-color);
+}
+
+@media screen and (max-width: 600px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+}
