@@ -523,3 +523,7 @@ footer .socialmedia {
         grid-template-columns: 1fr;
     }
 }
+
+.trip-grid h2 {
+    grid-column: 1 / -1;
+}
